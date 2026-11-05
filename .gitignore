@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.local
+
+# Local data
+*.db
+backend/data/
+
+# Node (Phase 3 frontend)
+node_modules/
+.next/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
